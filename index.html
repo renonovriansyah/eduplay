@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎯 Game Edukasi Anak</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Game Edukasi Anak</h1>
+      <div class="header-buttons">
+        <button id="toggle-sound" class="btn-sound">🔊 ON</button>
+        <button id="reset-progress" class="btn-reset"><i data-lucide="rotate-ccw"></i></button>
+      </div>
+    </header>
+
+    <div id="game-area"></div>
+
+    <div class="scrollable">
+      <h2>Daftar Level</h2>
+      <ul id="levels"></ul>
+    </div>
+  </div>
+
+  <!-- Popup Hasil -->
+  <div id="popup" class="hidden">
+    <div id="popup-content">
+      <div id="popup-animation"></div>
+      <p id="popup-message"></p>
+      <div>
+        <button id="popup-home">🏠 Home</button>
+        <button id="popup-next">➡️ Next</button>
+        <button id="popup-retry">🔄 Retry</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Popup Reset -->
+  <div id="reset-overlay" class="overlay hidden">
+    <div class="popup-box">
+      <svg class="warning-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+           viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 
+                 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 
+                 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+      </svg>
+      <p><b>Yakin ingin reset semua progress?</b></p>
+      <div class="popup-actions">
+        <button id="confirm-reset" class="btn-danger">Reset</button>
+        <button id="cancel-reset" class="btn-secondary">Batal</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sound -->
+  <audio id="correct-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-animated-small-group-applause-523.mp3"></audio>
+  <audio id="wrong-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-funny-fail-low-tone-2876.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
